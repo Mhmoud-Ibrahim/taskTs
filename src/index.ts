@@ -17,7 +17,7 @@ app.use(cors({
   origin: [
     'https://tasksnextjs.vercel.app',
     'https://api.cloudinary.com',
-    '*'
+    'http://localhost:8081'
   ], // رابط الفروينت اند الخاص بك
   methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS', 'PATCH'],
   credentials: true, 
